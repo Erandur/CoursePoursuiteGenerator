@@ -58,3 +58,6 @@ nunit-*.xml
 
 # Publication portable
 /publish/
+
+# Dossier de travail de Visual Studio
+.vs/
