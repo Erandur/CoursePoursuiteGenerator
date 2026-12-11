@@ -24,3 +24,15 @@ Une ligne par obstacle sous une section de milieu :
     Obstacle | Test | gain | echec (ecart, malus ou fin)
 
 Les tests automatiques attendent 12 obstacles par milieu ; l'application en demande au moins 10 parmi les milieux cochés.
+
+## Version
+
+La version est définie dans `Directory.Build.props` (`Version`, `AssemblyVersion`, `FileVersion`). Change les trois valeurs avant de publier ; l'application l'affiche en bas de la barre latérale.
+
+## Version portable
+
+    dotnet publish src/CoursePoursuiteGenerator.Presentation -p:PublishProfile=Portable
+
+La commande produit `publish/CoursePoursuiteGenerator` : un exécutable autonome pour Windows 64 bits (.NET inclus, rien à installer) et son dossier `Data`. Copier le dossier complet suffit. Le profil `Portable` est aussi proposé par l'écran « Publier » de Visual Studio. Le dossier `publish/` n'est pas versionné.
+
+Une nouvelle publication peut remplacer les tables du dossier `publish` : fais les modifications durables dans les fichiers sources.
