@@ -63,8 +63,10 @@ public partial class ChaseViewModel(ChaseService chaseService) : ObservableObjec
     [RelayCommand(CanExecute = nameof(CanRecord))]
     private void Record(RoundResult result)
     {
-        Rounds.First(r => r.Result is null).SetResult(result);
+        var round = Rounds.First(r => r.Result is null);
+        round.SetResult(result);
         Refresh();
+        Remember([round]);
     }
 
     private bool CanUndo() => Rounds.Any(r => r.Result is not null);
@@ -113,10 +115,20 @@ public partial class ChaseViewModel(ChaseService chaseService) : ObservableObjec
         try
         {
             Clipboard.SetText(text.ToString());
+            // Un tableau copié est destiné à être joué ailleurs : il compte comme joué.
+            Remember(Rounds);
         }
         catch (ExternalException)
         {
             ErrorMessage = "Le presse-papiers est occupé par une autre application. Réessayez.";
+        }
+    }
+
+    private void Remember(IEnumerable<RoundEntryViewModel> rounds)
+    {
+        if (_setup is not null && !chaseService.MarkPlayed(_setup.Setting, rounds.Select(r => r.Obstacle)))
+        {
+            ErrorMessage = "L'historique des obstacles joués n'a pas pu être enregistré.";
         }
     }
 

@@ -14,6 +14,14 @@ Saut d'un toit à l'autre | Athlétisme ou Agilité | 2 | fin
 Dédale de venelles identiques | Orientation ou Perception | 1 | ecart
 Charrette à bras surgissant d'un angle | Esquive ou Agilité | 1 | ecart
 Mendiant qui s'agrippe aux jambes | Force ou Charisme | 1 | malus
+Échoppe traversante à emprunter | Discrétion ou Charisme | 2 | ecart
+Gouttière à escalader | Escalade | 1 | ecart
+Chien errant qui mord les mollets | Dressage ou Esquive | 1 | malus
+Ivrognes sortant d'une taverne | Agilité ou Intimidation | 1 | ecart
+Palissade aux planches disjointes | Force ou Perception | 1 | ecart
+Volet qui s'ouvre au passage | Esquive ou Perception | 1 | malus
+Escalier raide à dévaler | Agilité ou Athlétisme | 1 | malus
+Porte cochère à refermer derrière soi | Force ou Ruse | 2 | ecart
 
 [marche]
 Foule compacte autour d'un bateleur | Agilité ou Charisme | 1 | ecart
@@ -28,6 +36,14 @@ Piste perdue entre les étals | Perception ou Intuition | 1 | ecart
 Cheval à vendre à emprunter au passage | Équitation ou Dressage | 2 | malus
 Sac d'épices éventré en nuage piquant | Endurance ou Résistance | 1 | malus
 Crier au voleur pour détourner la foule | Bluff ou Charisme | 2 | ecart
+Montreur d'ours dont la chaîne se tend | Dressage ou Agilité | 1 | ecart
+Pyramide de choux à faire s'écrouler | Force ou Ruse | 2 | ecart
+Crieur public et son attroupement | Charisme ou Agilité | 1 | ecart
+Brasero de marchand de marrons | Esquive ou Perception | 1 | malus
+Rouleaux de tissu déroulés au sol | Agilité ou Équilibre | 1 | malus
+Colporteur qui accroche votre manche | Charisme ou Force | 1 | malus
+Enclos à cochons à enjamber | Athlétisme ou Dressage | 1 | ecart
+Tire-laine qui profite de la bousculade | Perception ou Intimidation | 1 | ecart
 
 [port]
 Pontons glissants | Agilité ou Discrétion | 1 | malus
@@ -42,6 +58,14 @@ Grand saut entre deux quais | Athlétisme ou Force | 1 | fin
 Raccourci entre les entrepôts | Perception ou Orientation | 2 | ecart
 Passerelle d'embarquement que l'on retire | Athlétisme ou Charisme | 1 | ecart
 Tonneaux qui dévalent la rampe | Esquive ou Agilité | 1 | ecart
+Chaîne d'amarrage qui se tend | Perception ou Agilité | 1 | malus
+Marins ivres cherchant la bagarre | Intimidation ou Esquive | 1 | ecart
+Ballots de laine pour amortir un saut | Athlétisme ou Perception | 2 | malus
+Marée montante sur les marches | Force ou Natation | 1 | ecart
+Mouettes en furie sur les étals de criée | Sang-froid ou Perception | 1 | malus
+Filets de pêche étendus au sol | Agilité ou Perception | 1 | malus
+Gréement d'un navire à traverser | Escalade ou Équilibre | 2 | ecart
+Douaniers qui barrent la jetée | Bluff ou Charisme | 1 | ecart
 
 [haute-ville]
 Patrouille du guet qui contrôle les passants | Charisme ou Bluff | 1 | ecart
@@ -56,6 +80,14 @@ Noble indigné et sa suite | Charisme ou Intimidation | 1 | ecart
 Verrière au-dessus d'une salle de bal | Agilité ou Perception | 2 | fin
 Porte du quartier qui se referme | Athlétisme ou Charisme | 1 | ecart
 Litière et porteurs en travers de la rue | Agilité ou Force | 1 | malus
+Majordome à convaincre d'ouvrir | Charisme ou Bluff | 2 | ecart
+Statues et colonnes d'une esplanade | Discrétion ou Agilité | 1 | ecart
+Gravier bruyant d'une allée | Discrétion ou Athlétisme | 1 | malus
+Paons qui donnent l'alerte | Dressage ou Discrétion | 1 | malus
+Treille couverte de rosiers | Escalade ou Endurance | 1 | malus
+Chaise à porteurs à réquisitionner | Intimidation ou Commandement | 2 | ecart
+Chaînes tendues en travers de l'avenue | Athlétisme ou Perception | 1 | ecart
+Sortie de l'office au temple | Agilité ou Étiquette | 1 | ecart
 
 [campagne]
 Champ de blé haut | Orientation ou Perception | 1 | ecart
@@ -70,6 +102,14 @@ Muret de pierres sèches | Athlétisme ou Agilité | 1 | malus
 Averse violente qui noie la piste | Perception ou Survie | 1 | ecart
 Sentier de traverse à repérer | Survie ou Orientation | 2 | ecart
 Meule de foin et grange où brouiller la piste | Discrétion ou Ruse | 2 | ecart
+Chiens de ferme déchaînés | Dressage ou Athlétisme | 1 | malus
+Verger aux branches basses | Agilité ou Perception | 1 | malus
+Fossé d'irrigation | Athlétisme ou Agilité | 1 | ecart
+Charrette de foin à sauter au passage | Athlétisme ou Équilibre | 2 | ecart
+Taureau dans le pré | Dressage ou Esquive | 1 | ecart
+Chemin creux inondé | Endurance ou Natation | 1 | ecart
+Épouvantail à habiller de sa cape | Ruse ou Discrétion | 2 | ecart
+Moulin et ses ailes en mouvement | Perception ou Agilité | 1 | malus
 
 [foret]
 Racines traîtresses | Agilité ou Perception | 1 | malus
@@ -84,6 +124,14 @@ Brouillard entre les arbres | Orientation ou Perception | 1 | ecart
 Passage par les branches | Escalade ou Agilité | 2 | ecart
 Ruisseau pour effacer ses traces | Survie ou Discrétion | 2 | ecart
 Clairière à découvert sous les flèches | Athlétisme ou Discrétion | 1 | ecart
+Toiles d'araignée géantes | Force ou Perception | 1 | malus
+Terrier qui happe la cheville | Perception ou Agilité | 1 | malus
+Arbre mort à faire basculer derrière soi | Force ou Ingénierie | 2 | ecart
+Piste de gibier à emprunter | Survie ou Perception | 2 | ecart
+Charbonniers méfiants | Charisme ou Intimidation | 1 | ecart
+Ronciers en pente | Endurance ou Athlétisme | 1 | malus
+Fosse à loups camouflée | Perception ou Athlétisme | 1 | fin
+Cris d'oiseaux qui trahissent la position | Discrétion ou Survie | 1 | ecart
 
 [montagne]
 Éboulis instable | Agilité ou Équilibre | 1 | malus
@@ -98,6 +146,14 @@ Col à trouver dans la brume | Orientation ou Survie | 1 | ecart
 Glissade contrôlée sur un névé | Athlétisme ou Agilité | 2 | malus
 Crevasse à franchir | Athlétisme ou Force | 1 | ecart
 Chèvres sauvages sur le sentier | Dressage ou Agilité | 1 | ecart
+Escalier taillé dans la roche | Endurance | 1 | malus
+Torrent de fonte des neiges | Force ou Natation | 1 | ecart
+Rocher à faire rouler sur la piste | Force ou Ingénierie | 2 | ecart
+Refuge de berger où brouiller la piste | Discrétion ou Charisme | 2 | ecart
+Pente d'herbe mouillée | Équilibre ou Agilité | 1 | malus
+Tunnel naturel sous la falaise | Perception ou Orientation | 2 | ecart
+Aigle défendant son nid | Dressage ou Esquive | 1 | malus
+Corde de rappel à improviser | Escalade ou Dextérité | 1 | ecart
 
 [grottes]
 Boyau où il faut ramper | Agilité ou Endurance | 1 | ecart
@@ -112,6 +168,14 @@ Wagonnet de mine abandonné | Mécanique ou Agilité | 2 | malus
 Champignons aux spores étourdissantes | Résistance ou Connaissance | 1 | malus
 Éboulement partiel | Force ou Escalade | 1 | ecart
 Créature endormie à contourner | Discrétion ou Sang-froid | 1 | ecart
+Rivière souterraine à suivre | Natation ou Orientation | 2 | ecart
+Sol d'argile qui aspire les bottes | Force ou Endurance | 1 | ecart
+Nappe de gaz près des flammes | Perception ou Connaissance | 1 | malus
+Puits vertical à remonter | Escalade | 1 | ecart
+Cristaux tranchants | Agilité ou Perception | 1 | malus
+Galerie des mineurs fantômes | Sang-froid | 1 | malus
+Corniche au-dessus de la lave | Équilibre ou Sang-froid | 1 | fin
+Marques de mineurs à déchiffrer | Connaissance ou Perception | 2 | ecart
 
 [egouts]
 Eaux croupies jusqu'à la taille | Force ou Endurance | 1 | ecart
@@ -126,6 +190,14 @@ Contrebandiers surpris en plein trafic | Intimidation ou Bluff | 1 | ecart
 Chute vers le collecteur principal | Agilité ou Natation | 1 | fin
 Échelle de fer descellée | Escalade ou Force | 1 | malus
 Lumière unique à éteindre pour disparaître | Discrétion ou Ruse | 2 | ecart
+Déversoir à remonter à contre-courant | Force ou Natation | 1 | ecart
+Crocodile ou chose qui lui ressemble | Sang-froid ou Esquive | 1 | ecart
+Toiles de moisissure en rideau | Résistance ou Force | 1 | malus
+Passerelle faite d'une seule planche | Équilibre ou Agilité | 1 | malus
+Mendiants des profondeurs qui guident ou trahissent | Charisme ou Intuition | 2 | ecart
+Voûte effondrée à franchir | Escalade ou Force | 1 | ecart
+Gaz qui s'enflamme à la torche | Perception ou Connaissance | 1 | malus
+Bouche d'égout vers la rue | Force ou Orientation | 2 | ecart
 
 [forteresse]
 Escalier en colimaçon | Endurance ou Agilité | 1 | malus
@@ -140,3 +212,11 @@ Saut dans les douves | Athlétisme ou Natation | 2 | fin
 Salle de garde à traverser au culot | Charisme ou Bluff | 2 | ecart
 Dalle piégée | Perception ou Esquive | 1 | malus
 Lustre pour franchir la grande salle | Agilité ou Athlétisme | 2 | malus
+Pont-levis qui se relève | Athlétisme ou Agilité | 2 | fin
+Cloche d'alarme à faire taire | Discrétion ou Agilité | 2 | ecart
+Servante chargée de linge | Agilité ou Charisme | 1 | malus
+Molosses du chenil | Dressage ou Intimidation | 1 | ecart
+Meurtrière d'où pleuvent les traits | Esquive ou Perception | 1 | malus
+Livrée à enfiler pour passer inaperçu | Discrétion ou Bluff | 2 | ecart
+Couloirs tous semblables | Orientation ou Perception | 1 | ecart
+Chaîne de la herse à saboter | Force ou Mécanique | 2 | ecart

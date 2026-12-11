@@ -2,9 +2,9 @@
 
   <!-- Version unique de l'application, partagée par tous les projets de la solution. -->
   <PropertyGroup>
-    <Version>1.0.0.0</Version>
-    <AssemblyVersion>1.0.0.0</AssemblyVersion>
-    <FileVersion>1.0.0.0</FileVersion>
+    <Version>1.1.0.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
   </PropertyGroup>
 
   <!-- Pas de fichiers .pdb en Release (compilation et publication) ; le débogage reste possible en Debug. -->

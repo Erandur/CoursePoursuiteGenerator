@@ -2,7 +2,7 @@ using CoursePoursuiteGenerator.Domain;
 
 namespace CoursePoursuiteGenerator.Application;
 
-public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker)
+public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker, ObstacleHistory history)
 {
     public const int RoundCount = 10;
 
@@ -15,14 +15,18 @@ public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker)
                 $"Il faut au moins {RoundCount} obstacles dans les milieux choisis ({pool.Count} disponibles).");
         }
 
-        return picker.Pick(pool, RoundCount).Select(ToDto).ToList();
+        return picker.Pick(pool, RoundCount, Recency(setting)).Select(ToDto).ToList();
     }
 
     public ObstacleDto? PickReplacement(Setting setting, IReadOnlyCollection<Terrain> terrains, IReadOnlyCollection<string> usedTitles)
     {
-        var obstacle = picker.PickReplacement(Pool(setting, terrains), usedTitles);
+        var obstacle = picker.PickReplacement(Pool(setting, terrains), usedTitles, Recency(setting));
         return obstacle is null ? null : ToDto(obstacle);
     }
+
+    /// <summary>Retient des obstacles joués, pour les tirer en dernier la fois suivante.</summary>
+    public bool MarkPlayed(Setting setting, IEnumerable<ObstacleDto> obstacles) =>
+        history.Add(setting, obstacles.Select(o => o.Title));
 
     /// <summary>Valeurs proposées par défaut ; le meneur peut ensuite les modifier.</summary>
     public ChaseRulesDto GetDefaultRules(PlayerRole role, Difficulty difficulty) => (role, difficulty) switch
@@ -45,6 +49,8 @@ public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker)
         return new ChaseStatusDto(
             status.State, status.Reason, status.Gap, status.RoundsPlayed, status.PenaltyPending, status.GapHistory);
     }
+
+    private Func<Obstacle, int> Recency(Setting setting) => o => history.Rank(setting, o.Title);
 
     private List<Obstacle> Pool(Setting setting, IReadOnlyCollection<Terrain> terrains) =>
         catalog.Get(setting).Where(o => terrains.Contains(o.Terrain)).ToList();

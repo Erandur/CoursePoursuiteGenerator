@@ -14,6 +14,14 @@ Saut entre deux blocs d'habitation | Athlétisme ou Agilité | 2 | fin
 Dédale de coursives sans signalisation | Orientation ou Perception | 1 | ecart
 Drone de livraison en travers | Esquive ou Agilité | 1 | ecart
 Écrans publicitaires aveuglants | Perception ou Sang-froid | 1 | malus
+Taxi à intercepter | Charisme ou Pilotage | 2 | ecart
+Grillage de chantier | Escalade ou Athlétisme | 1 | ecart
+Chien cybernétique de garde | Technologie ou Esquive | 1 | malus
+Fêtards sortant d'un club | Agilité ou Intimidation | 1 | ecart
+Flaque de liquide de refroidissement | Perception ou Agilité | 1 | malus
+Panne de secteur et noir complet | Perception ou Orientation | 1 | ecart
+Escalator à contresens | Athlétisme ou Endurance | 1 | malus
+Volet blindé à abaisser derrière soi | Informatique ou Force | 2 | ecart
 
 [marche]
 Foule devant un écran géant | Agilité ou Charisme | 1 | ecart
@@ -28,6 +36,14 @@ Piste perdue entre les échoppes | Perception ou Intuition | 1 | ecart
 Cape à capuche à saisir pour se fondre | Discrétion | 2 | ecart
 Passage au-dessus des auvents | Escalade ou Athlétisme | 2 | ecart
 Émeute naissante à attiser | Charisme ou Commandement | 2 | malus
+Nuée de drones publicitaires | Perception ou Technologie | 1 | malus
+Étal d'armes dont le marchand s'énerve | Intimidation ou Bluff | 1 | ecart
+Cuves d'aquaculture à enjamber | Athlétisme ou Équilibre | 1 | ecart
+Rideau de perles et arrière-boutique | Perception ou Discrétion | 2 | ecart
+Pickpocket qui profite de la cohue | Perception ou Intimidation | 1 | ecart
+Générateur à saboter pour couper les lumières | Technologie ou Explosifs | 2 | malus
+Prédicateur et ses fidèles | Charisme ou Agilité | 1 | ecart
+Fruits exotiques répandus au sol | Agilité ou Équilibre | 1 | malus
 
 [port]
 Chariot gravitationnel en travers du quai | Pilotage ou Esquive | 1 | ecart
@@ -42,6 +58,14 @@ Carburant répandu sur le pont | Équilibre ou Agilité | 1 | malus
 Raccourci par la soute d'un cargo | Perception ou Discrétion | 2 | ecart
 Équipage en permission qui bloque le passage | Intimidation ou Charisme | 1 | ecart
 Porte de hangar en fermeture | Athlétisme ou Informatique | 1 | ecart
+Dockers en grève et piquet de blocage | Charisme ou Intimidation | 1 | ecart
+Tuyau de carburant qui fouette | Esquive ou Perception | 1 | malus
+Tapis à bagages à emprunter | Équilibre ou Agilité | 2 | malus
+Annonce d'évacuation à déclencher | Informatique ou Bluff | 2 | ecart
+Sas de quarantaine | Médecine ou Bluff | 1 | ecart
+Navette en phase d'atterrissage | Perception ou Esquive | 1 | ecart
+Passerelle de service au-dessus du vide | Équilibre ou Sang-froid | 1 | fin
+Droïde de piste à reprogrammer | Technologie ou Informatique | 2 | ecart
 
 [haute-ville]
 Portique de sécurité biométrique | Informatique ou Bluff | 1 | ecart
@@ -56,6 +80,14 @@ Tourelle paralysante | Esquive ou Informatique | 1 | malus
 Hall aux hologrammes trompeurs | Perception ou Sang-froid | 1 | ecart
 Cadre influent et son escorte | Charisme ou Bluff | 1 | ecart
 Cloisons de confinement qui descendent | Athlétisme ou Force | 1 | ecart
+Réceptionniste synthétique | Bluff ou Informatique | 1 | ecart
+Sol lustré d'un atrium | Agilité ou Équilibre | 1 | malus
+Gyrostation de véhicules de luxe | Pilotage ou Conduite | 2 | ecart
+Arrosage automatique chimique | Résistance ou Perception | 1 | malus
+Nacelle de lavage de vitres | Technologie ou Équilibre | 2 | ecart
+Alerte de reconnaissance faciale | Discrétion ou Technologie | 1 | ecart
+Galerie d'art et vitrines fragiles | Agilité ou Discrétion | 1 | malus
+Badge d'un cadre à subtiliser | Dextérité ou Bluff | 2 | ecart
 
 [campagne]
 Champs hydroponiques inondés | Endurance ou Agilité | 1 | malus
@@ -70,6 +102,14 @@ Antennes et haubans | Perception ou Agilité | 1 | malus
 Piste de service à repérer | Survie ou Orientation | 2 | ecart
 Silos où brouiller les capteurs | Discrétion ou Technologie | 2 | ecart
 Terrain miné d'anciens combats | Perception ou Sang-froid | 2 | fin
+Éoliennes et pales basses | Perception ou Agilité | 1 | malus
+Drone d'épandage | Esquive ou Technologie | 1 | malus
+Serre pressurisée à traverser | Perception ou Discrétion | 2 | ecart
+Bétail génétiquement modifié paniqué | Dressage ou Agilité | 1 | ecart
+Pipeline à suivre | Équilibre ou Orientation | 2 | ecart
+Ravine creusée par l'extraction | Athlétisme ou Agilité | 1 | ecart
+Poste de contrôle de la milice | Bluff ou Charisme | 1 | ecart
+Sol spongieux de terraformation | Endurance ou Survie | 1 | malus
 
 [foret]
 Lianes urticantes | Agilité ou Endurance | 1 | malus
@@ -84,6 +124,14 @@ Tronc géant au-dessus d'un gouffre | Équilibre ou Agilité | 1 | fin
 Monture locale à apprivoiser | Dressage | 2 | malus
 Végétation dense à trancher | Force ou Survie | 1 | ecart
 Boue pour masquer sa signature thermique | Survie ou Discrétion | 2 | ecart
+Champ de cosses explosives | Perception ou Esquive | 1 | malus
+Racines qui se referment | Force ou Agilité | 1 | ecart
+Nuée d'insectes luminescents | Sang-froid ou Résistance | 1 | malus
+Ruines d'une base envahie | Perception ou Informatique | 2 | ecart
+Rivière aux prédateurs | Natation ou Équilibre | 1 | ecart
+Brume corrosive | Résistance ou Survie | 1 | ecart
+Appeau pour détourner les poursuivants | Ruse ou Connaissance | 2 | ecart
+Fosse digestive sous les feuilles | Perception ou Athlétisme | 1 | fin
 
 [montagne]
 Dunes mouvantes | Endurance ou Survie | 1 | ecart
@@ -98,6 +146,14 @@ Ver des sables sensible aux vibrations | Discrétion ou Sang-froid | 1 | ecart
 Épave à traverser | Perception ou Agilité | 1 | malus
 Arche rocheuse comme raccourci | Orientation ou Survie | 2 | ecart
 Vent chargé de sable tranchant | Résistance ou Endurance | 1 | malus
+Champ de geysers | Perception ou Agilité | 1 | malus
+Rover en panne à relancer | Mécanique ou Conduite | 2 | ecart
+Croûte de sel qui cède | Perception ou Survie | 1 | ecart
+Atmosphère raréfiée | Endurance ou Résistance | 1 | malus
+Grottes d'ombre pour échapper aux drones | Discrétion ou Survie | 2 | ecart
+Falaise à descendre en rappel | Escalade ou Dextérité | 1 | ecart
+Nuée de charognards volants | Sang-froid ou Esquive | 1 | malus
+Câble de transport minier | Équilibre ou Athlétisme | 2 | fin
 
 [grottes]
 Boyau de forage où il faut ramper | Agilité ou Endurance | 1 | ecart
@@ -112,6 +168,14 @@ Fuite d'atmosphère | Technologie ou Endurance | 1 | malus
 Nid de parasites des roches | Sang-froid ou Esquive | 1 | malus
 Éboulement de galerie | Force ou Escalade | 1 | ecart
 Wagonnet magnétique | Mécanique ou Pilotage | 2 | ecart
+Ascenseur de mine à relancer | Mécanique ou Technologie | 2 | ecart
+Cristaux qui brouillent les communications | Orientation ou Intuition | 1 | ecart
+Poussière de minerai aveuglante | Perception ou Résistance | 1 | malus
+Passerelle minière rouillée | Équilibre ou Agilité | 1 | malus
+Sas de pressurisation manuel | Force ou Ingénierie | 1 | ecart
+Contremaître et son équipe | Bluff ou Intimidation | 1 | ecart
+Faille ouverte sur le vide spatial | Athlétisme ou Sang-froid | 1 | fin
+Robot-chenille de forage à chevaucher | Pilotage ou Équilibre | 2 | malus
 
 [egouts]
 Cuve de rétention à traverser | Natation ou Endurance | 1 | ecart
@@ -126,6 +190,14 @@ Récupérateurs clandestins | Intimidation ou Bluff | 1 | ecart
 Gaine de ventilation comme raccourci | Escalade ou Agilité | 2 | ecart
 Plans du réseau sur une borne | Informatique ou Perception | 2 | ecart
 Écoulement brûlant | Esquive ou Endurance | 1 | malus
+Boues de retraitement | Force ou Endurance | 1 | ecart
+Rayons de stérilisation | Perception ou Informatique | 1 | malus
+Droïde nettoyeur trop zélé | Esquive ou Technologie | 1 | malus
+Collecteur à gravité inversée | Manœuvre en apesanteur ou Agilité | 1 | ecart
+Colonie de squatteurs | Charisme ou Intimidation | 1 | ecart
+Vanne à ouvrir sur les poursuivants | Force ou Mécanique | 2 | ecart
+Grille laser de sécurité | Agilité ou Informatique | 1 | malus
+Capsule de transfert des déchets | Technologie ou Sang-froid | 2 | malus
 
 [forteresse]
 Sas qui se verrouille | Informatique ou Technologie | 1 | ecart
@@ -140,3 +212,11 @@ Réfectoire bondé | Agilité ou Charisme | 1 | malus
 Cloison coupe-feu à abaisser derrière soi | Informatique ou Force | 2 | ecart
 Pont d'ingénierie et fuites de plasma | Perception ou Agilité | 1 | ecart
 Plan des ponts à se remémorer | Connaissance ou Intuition | 1 | ecart
+Ascenseur bloqué entre deux ponts | Technologie ou Escalade | 1 | ecart
+Champ de force qui s'active | Informatique ou Agilité | 1 | ecart
+Uniforme à enfiler pour passer inaperçu | Discrétion ou Bluff | 2 | ecart
+Soute en plein chargement | Agilité ou Perception | 1 | malus
+Interphone pour diffuser un faux ordre | Bluff ou Commandement | 2 | ecart
+Tourelle de coursive | Esquive ou Informatique | 1 | malus
+Caisses de munitions à renverser | Force ou Agilité | 2 | malus
+Capsule de sauvetage éjectée sous vos pieds | Perception ou Agilité | 1 | fin

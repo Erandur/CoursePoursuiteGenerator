@@ -28,7 +28,11 @@ public partial class App : System.Windows.Application
             return;
         }
 
-        var chaseService = new ChaseService(catalog, new ObstaclePicker(Random.Shared));
+        // L'historique vit hors du dossier de l'application : une nouvelle publication ne l'efface pas.
+        var history = new ObstacleHistory(Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+            "CoursePoursuiteGenerator", "historique.txt"));
+        var chaseService = new ChaseService(catalog, new ObstaclePicker(Random.Shared), history);
         var viewModel = new MainViewModel(new SetupViewModel(chaseService), new ChaseViewModel(chaseService));
         new MainWindow(viewModel).Show();
     }

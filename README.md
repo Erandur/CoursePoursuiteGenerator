@@ -16,6 +16,10 @@ L'écart est la distance entre fuyards et poursuivants.
 - Échec : selon l'obstacle, perte de 1, malus au test suivant (écart inchangé) ou fin de la poursuite.
 - Échec critique : perte de 2, ou de 1 avec le malus ; fin de la poursuite sur un obstacle de ce type.
 
+## Obstacles déjà joués
+
+Un obstacle compte comme joué dès qu'un résultat est saisi, ou quand le tableau est copié. Les obstacles jamais joués sortent en premier, puis les plus anciens. L'historique est dans `%AppData%\CoursePoursuiteGenerator\historique.txt` ; supprime ce fichier pour repartir de zéro.
+
 ## Modifier les obstacles
 
 Les tables sont dans `src/CoursePoursuiteGenerator.Application/Data` (`medfan.txt`, `sf.txt`).
@@ -23,7 +27,7 @@ Une ligne par obstacle sous une section de milieu :
 
     Obstacle | Test | gain | echec (ecart, malus ou fin)
 
-Les tests automatiques attendent 12 obstacles par milieu ; l'application en demande au moins 10 parmi les milieux cochés.
+Les tests automatiques attendent 20 obstacles par milieu ; l'application en demande au moins 10 parmi les milieux cochés.
 
 ## Version
 
