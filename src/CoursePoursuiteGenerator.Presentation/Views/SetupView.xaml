@@ -1,0 +1,56 @@
+<UserControl x:Class="CoursePoursuiteGenerator.Presentation.Views.SetupView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="1000" d:DesignHeight="700" Background="Transparent">
+    <DockPanel>
+        <TextBlock DockPanel.Dock="Top" Text="Préparation" Style="{StaticResource PageTitle}" />
+
+        <StackPanel DockPanel.Dock="Bottom" Margin="0,12,0,0">
+            <TextBlock Text="{Binding ErrorMessage}" Foreground="{StaticResource ErrorBrush}" Margin="0,0,0,8"
+                       TextWrapping="Wrap"
+                       Visibility="{Binding ErrorMessage, Converter={StaticResource StringEmptyToVis}}" />
+            <Button Content="Générer le tableau" Style="{StaticResource PrimaryActionButton}"
+                    HorizontalAlignment="Left" MinWidth="200" Command="{Binding GenerateCommand}" />
+        </StackPanel>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <WrapPanel>
+                <Border Style="{StaticResource Card}" Width="320" Margin="0,0,12,12" VerticalAlignment="Top">
+                    <StackPanel>
+                        <TextBlock Text="Univers" Style="{StaticResource SectionTitle}" Margin="0,0,0,4" />
+                        <ComboBox ItemsSource="{Binding SettingChoices}" SelectedItem="{Binding SelectedSetting}" />
+
+                        <TextBlock Text="Camp des joueurs" Style="{StaticResource SectionTitle}" />
+                        <ComboBox ItemsSource="{Binding RoleChoices}" SelectedItem="{Binding SelectedRole}" />
+
+                        <TextBlock Text="Difficulté" Style="{StaticResource SectionTitle}" />
+                        <ComboBox ItemsSource="{Binding DifficultyChoices}" SelectedItem="{Binding SelectedDifficulty}" />
+
+                        <TextBlock Text="Écart de départ" Style="{StaticResource SectionTitle}" />
+                        <ComboBox ItemsSource="{Binding GapChoices}" SelectedItem="{Binding StartGap}" />
+
+                        <StackPanel Visibility="{Binding PlayersFlee, Converter={StaticResource BoolToVis}}">
+                            <TextBlock Text="Seuil de réussite (écart final)" Style="{StaticResource SectionTitle}" />
+                            <ComboBox ItemsSource="{Binding GapChoices}" SelectedItem="{Binding TargetGap}" />
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <Border Style="{StaticResource Card}" Width="320" Margin="0,0,0,12" VerticalAlignment="Top">
+                    <StackPanel>
+                        <TextBlock Text="Milieux traversés" Style="{StaticResource SectionTitle}" Margin="0,0,0,4" />
+                        <ItemsControl ItemsSource="{Binding Terrains}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <CheckBox Content="{Binding Label}" IsChecked="{Binding IsChecked}" Margin="0,3" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>

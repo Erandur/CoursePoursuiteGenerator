@@ -1,0 +1,142 @@
+# Univers médiéval fantastique.
+# Format : Obstacle | Test | gain en cas de réussite | effet d'un échec (ecart, malus, fin)
+
+[ruelles]
+Linge tendu en travers de la ruelle | Agilité ou Perception | 1 | malus
+Tas de caisses qui barre le passage | Force ou Escalade | 1 | ecart
+Pavés glissants dans une pente | Agilité ou Endurance | 1 | malus
+Mur au fond d'une impasse | Escalade | 1 | ecart
+Porte de service entrouverte vers une cour | Perception ou Discrétion | 2 | ecart
+Bande de coupe-jarrets qui exige un péage | Intimidation ou Charisme | 1 | ecart
+Seau d'immondices jeté d'une fenêtre | Esquive ou Perception | 1 | malus
+Course sur des tuiles branlantes | Agilité ou Escalade | 2 | ecart
+Saut d'un toit à l'autre | Athlétisme ou Agilité | 2 | fin
+Dédale de venelles identiques | Orientation ou Perception | 1 | ecart
+Charrette à bras surgissant d'un angle | Esquive ou Agilité | 1 | ecart
+Mendiant qui s'agrippe aux jambes | Force ou Charisme | 1 | malus
+
+[marche]
+Foule compacte autour d'un bateleur | Agilité ou Charisme | 1 | ecart
+Chariot de poissons renversé | Agilité ou Équilibre | 1 | malus
+Étal de poteries sur la trajectoire | Agilité ou Esquive | 1 | malus
+Garde qui s'interpose | Charisme ou Force | 1 | ecart
+Troupeau d'oies affolées | Dressage ou Agilité | 1 | malus
+Marchand furieux armé d'une louche | Intimidation ou Esquive | 1 | ecart
+Auvents de toile à utiliser comme raccourci | Escalade ou Agilité | 2 | ecart
+Procession religieuse qui coupe la place | Discrétion ou Charisme | 1 | ecart
+Piste perdue entre les étals | Perception ou Intuition | 1 | ecart
+Cheval à vendre à emprunter au passage | Équitation ou Dressage | 2 | malus
+Sac d'épices éventré en nuage piquant | Endurance ou Résistance | 1 | malus
+Crier au voleur pour détourner la foule | Bluff ou Charisme | 2 | ecart
+
+[port]
+Pontons glissants | Agilité ou Discrétion | 1 | malus
+Chariots de fret qui barrent le quai | Force ou Escalade | 1 | ecart
+Corde à saisir pour pivoter | Agilité ou Escalade | 1 | malus
+Foule de dockers et de marchands | Charisme ou Intimidation | 1 | ecart
+Bond sur une barque amarrée | Agilité ou Équilibre | 1 | ecart
+Filet lancé par un marin | Esquive ou Force | 1 | malus
+Échafaudage aux planches pourries | Perception ou Agilité | 1 | malus
+Passage sous une grue en mouvement | Agilité ou Discrétion | 1 | ecart
+Grand saut entre deux quais | Athlétisme ou Force | 1 | fin
+Raccourci entre les entrepôts | Perception ou Orientation | 2 | ecart
+Passerelle d'embarquement que l'on retire | Athlétisme ou Charisme | 1 | ecart
+Tonneaux qui dévalent la rampe | Esquive ou Agilité | 1 | ecart
+
+[haute-ville]
+Patrouille du guet qui contrôle les passants | Charisme ou Bluff | 1 | ecart
+Grille de jardin privé | Escalade ou Crochetage | 1 | ecart
+Chiens de garde lâchés dans un parc | Dressage ou Athlétisme | 1 | malus
+Carrosse lancé au grand trot | Esquive ou Agilité | 1 | ecart
+Réception mondaine à traverser | Étiquette ou Discrétion | 2 | ecart
+Haies d'un labyrinthe végétal | Orientation ou Perception | 1 | ecart
+Bassin et fontaines au marbre mouillé | Agilité ou Équilibre | 1 | malus
+Balcons à enchaîner | Escalade ou Athlétisme | 2 | ecart
+Noble indigné et sa suite | Charisme ou Intimidation | 1 | ecart
+Verrière au-dessus d'une salle de bal | Agilité ou Perception | 2 | fin
+Porte du quartier qui se referme | Athlétisme ou Charisme | 1 | ecart
+Litière et porteurs en travers de la rue | Agilité ou Force | 1 | malus
+
+[campagne]
+Champ de blé haut | Orientation ou Perception | 1 | ecart
+Haie épineuse | Athlétisme ou Endurance | 1 | malus
+Boue d'un champ fraîchement labouré | Endurance ou Force | 1 | malus
+Troupeau de moutons sur le chemin | Dressage ou Agilité | 1 | ecart
+Rivière à gué | Natation ou Perception | 1 | ecart
+Pont de bois à moitié effondré | Agilité ou Équilibre | 1 | malus
+Fermier qui prend les coureurs pour des brigands | Charisme ou Intimidation | 1 | ecart
+Cheval de trait dans un enclos | Équitation ou Dressage | 2 | ecart
+Muret de pierres sèches | Athlétisme ou Agilité | 1 | malus
+Averse violente qui noie la piste | Perception ou Survie | 1 | ecart
+Sentier de traverse à repérer | Survie ou Orientation | 2 | ecart
+Meule de foin et grange où brouiller la piste | Discrétion ou Ruse | 2 | ecart
+
+[foret]
+Racines traîtresses | Agilité ou Perception | 1 | malus
+Fourrés impénétrables | Force ou Survie | 1 | ecart
+Tronc couché au-dessus d'un ravin | Équilibre ou Agilité | 1 | fin
+Piège de braconnier | Perception ou Esquive | 1 | malus
+Nid de guêpes dérangé | Esquive ou Endurance | 1 | malus
+Sanglier surpris dans sa bauge | Dressage ou Esquive | 1 | ecart
+Branches basses en pleine course | Agilité ou Perception | 1 | malus
+Marécage dissimulé sous la mousse | Survie ou Force | 1 | ecart
+Brouillard entre les arbres | Orientation ou Perception | 1 | ecart
+Passage par les branches | Escalade ou Agilité | 2 | ecart
+Ruisseau pour effacer ses traces | Survie ou Discrétion | 2 | ecart
+Clairière à découvert sous les flèches | Athlétisme ou Discrétion | 1 | ecart
+
+[montagne]
+Éboulis instable | Agilité ou Équilibre | 1 | malus
+Corniche étroite | Équilibre ou Sang-froid | 1 | fin
+Paroi à escalader | Escalade | 2 | ecart
+Pont de corde qui tangue | Agilité ou Sang-froid | 1 | malus
+Souffle court en altitude | Endurance | 1 | malus
+Rafales de vent | Force ou Endurance | 1 | ecart
+Chute de pierres | Esquive ou Perception | 1 | ecart
+Plaque de glace | Agilité ou Perception | 1 | malus
+Col à trouver dans la brume | Orientation ou Survie | 1 | ecart
+Glissade contrôlée sur un névé | Athlétisme ou Agilité | 2 | malus
+Crevasse à franchir | Athlétisme ou Force | 1 | ecart
+Chèvres sauvages sur le sentier | Dressage ou Agilité | 1 | ecart
+
+[grottes]
+Boyau où il faut ramper | Agilité ou Endurance | 1 | ecart
+Torche qui vacille dans un courant d'air | Dextérité ou Perception | 1 | malus
+Gouffre à franchir | Athlétisme ou Agilité | 1 | fin
+Colonie de chauves-souris | Sang-froid ou Perception | 1 | malus
+Bifurcation aux échos trompeurs | Orientation ou Perception | 1 | ecart
+Plafond bas hérissé de stalactites | Esquive ou Agilité | 1 | malus
+Lac souterrain glacé | Natation ou Endurance | 1 | ecart
+Étayage vermoulu à faire céder derrière soi | Force ou Ingénierie | 2 | ecart
+Wagonnet de mine abandonné | Mécanique ou Agilité | 2 | malus
+Champignons aux spores étourdissantes | Résistance ou Connaissance | 1 | malus
+Éboulement partiel | Force ou Escalade | 1 | ecart
+Créature endormie à contourner | Discrétion ou Sang-froid | 1 | ecart
+
+[egouts]
+Eaux croupies jusqu'à la taille | Force ou Endurance | 1 | ecart
+Rebord visqueux le long du canal | Équilibre ou Agilité | 1 | malus
+Grille rouillée | Force ou Crochetage | 1 | ecart
+Nuée de rats | Sang-froid ou Esquive | 1 | malus
+Miasmes suffocants | Résistance ou Endurance | 1 | malus
+Vanne qui libère un flot soudain | Athlétisme ou Perception | 1 | ecart
+Échos qui brouillent la direction | Orientation ou Perception | 1 | ecart
+Conduit étroit comme raccourci | Agilité ou Escalade | 2 | ecart
+Contrebandiers surpris en plein trafic | Intimidation ou Bluff | 1 | ecart
+Chute vers le collecteur principal | Agilité ou Natation | 1 | fin
+Échelle de fer descellée | Escalade ou Force | 1 | malus
+Lumière unique à éteindre pour disparaître | Discrétion ou Ruse | 2 | ecart
+
+[forteresse]
+Escalier en colimaçon | Endurance ou Agilité | 1 | malus
+Herse qui descend | Athlétisme ou Force | 1 | ecart
+Sentinelles au bout du couloir | Bluff ou Discrétion | 1 | ecart
+Porte verrouillée | Crochetage ou Force | 1 | ecart
+Passage secret derrière une tapisserie | Perception ou Intuition | 2 | ecart
+Armures d'apparat à renverser derrière soi | Force ou Agilité | 2 | malus
+Cuisines en plein service | Agilité ou Charisme | 1 | malus
+Chemin de ronde sous les carreaux | Esquive ou Discrétion | 1 | ecart
+Saut dans les douves | Athlétisme ou Natation | 2 | fin
+Salle de garde à traverser au culot | Charisme ou Bluff | 2 | ecart
+Dalle piégée | Perception ou Esquive | 1 | malus
+Lustre pour franchir la grande salle | Agilité ou Athlétisme | 2 | malus
