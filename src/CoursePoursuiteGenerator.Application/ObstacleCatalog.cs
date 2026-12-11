@@ -4,24 +4,10 @@ namespace CoursePoursuiteGenerator.Application;
 
 /// <summary>
 /// Lit les tables d'obstacles depuis des fichiers texte modifiables à la main :
-/// une section [milieu], puis une ligne "Obstacle | Test | gain | échec" par obstacle.
+/// une section [Nom du milieu], puis une ligne "Obstacle | Test | gain | échec" par obstacle.
 /// </summary>
 public sealed class ObstacleCatalog
 {
-    private static readonly Dictionary<string, Terrain> Sections = new(StringComparer.OrdinalIgnoreCase)
-    {
-        ["ruelles"] = Terrain.Alleys,
-        ["marche"] = Terrain.Marketplace,
-        ["port"] = Terrain.Docks,
-        ["haute-ville"] = Terrain.UpperCity,
-        ["campagne"] = Terrain.Countryside,
-        ["foret"] = Terrain.Forest,
-        ["montagne"] = Terrain.Mountains,
-        ["grottes"] = Terrain.Caves,
-        ["egouts"] = Terrain.Sewers,
-        ["forteresse"] = Terrain.Stronghold
-    };
-
     private readonly Dictionary<Setting, IReadOnlyList<Obstacle>> _obstacles;
 
     private ObstacleCatalog(Dictionary<Setting, IReadOnlyList<Obstacle>> obstacles) => _obstacles = obstacles;
@@ -34,12 +20,15 @@ public sealed class ObstacleCatalog
 
     public IReadOnlyList<Obstacle> Get(Setting setting) => _obstacles[setting];
 
+    /// <summary>Milieux d'un univers, dans l'ordre du fichier.</summary>
+    public IReadOnlyList<string> GetTerrains(Setting setting) => _obstacles[setting].Select(o => o.Terrain).Distinct().ToList();
+
     private static IReadOnlyList<Obstacle> ParseFile(string path) => Parse(File.ReadAllLines(path), Path.GetFileName(path));
 
     public static IReadOnlyList<Obstacle> Parse(IReadOnlyList<string> lines, string fileName)
     {
         var obstacles = new List<Obstacle>();
-        Terrain? terrain = null;
+        string? terrain = null;
 
         for (var index = 0; index < lines.Count; index++)
         {
@@ -53,12 +42,17 @@ public sealed class ObstacleCatalog
 
             if (line.StartsWith('[') && line.EndsWith(']'))
             {
-                terrain = Sections.TryGetValue(line[1..^1], out var found) ? found : throw Error("milieu inconnu.");
+                terrain = line[1..^1].Trim();
+                if (terrain.Length == 0)
+                {
+                    throw Error("le milieu n'a pas de nom.");
+                }
+
                 continue;
             }
 
             var parts = line.Split('|', StringSplitOptions.TrimEntries);
-            if (terrain is not Terrain current || parts.Length != 4)
+            if (terrain is null || parts.Length != 4)
             {
                 throw Error("attendu \"Obstacle | Test | gain | échec\" sous une section [milieu].");
             }
@@ -76,7 +70,7 @@ public sealed class ObstacleCatalog
                 _ => throw Error("l'échec doit valoir ecart, malus ou fin.")
             };
 
-            obstacles.Add(new Obstacle(current, parts[0], parts[1], gain, effect));
+            obstacles.Add(new Obstacle(terrain, parts[0], parts[1], gain, effect));
         }
 
         return obstacles;

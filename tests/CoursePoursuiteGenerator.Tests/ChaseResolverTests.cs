@@ -5,7 +5,7 @@ namespace CoursePoursuiteGenerator.Tests;
 public class ChaseResolverTests
 {
     private static PlayedRound Round(RoundResult result, FailureEffect effect = FailureEffect.LoseGround, int gain = 1) =>
-        new(new Obstacle(Terrain.Alleys, "o", "t", gain, effect), result);
+        new(new Obstacle("Ruelles", "o", "t", gain, effect), result);
 
     private static ChaseStatus Resolve(PlayerRole role, int start, int target, params PlayedRound[] rounds) =>
         ChaseResolver.Resolve(new ChaseRules(role, 10, start, target), rounds);

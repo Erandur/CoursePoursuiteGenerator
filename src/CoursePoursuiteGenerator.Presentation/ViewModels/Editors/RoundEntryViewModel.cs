@@ -5,17 +5,14 @@ using CoursePoursuiteGenerator.Domain;
 namespace CoursePoursuiteGenerator.Presentation.ViewModels.Editors;
 
 /// <summary>Une ligne du tableau : un obstacle et le résultat saisi par le meneur.</summary>
-public partial class RoundEntryViewModel(int number, Setting setting, ObstacleDto obstacle) : ObservableObject
+public partial class RoundEntryViewModel(int number, ObstacleDto obstacle) : ObservableObject
 {
     public int Number { get; } = number;
 
     [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(TerrainText))]
     [NotifyPropertyChangedFor(nameof(SuccessText))]
     [NotifyPropertyChangedFor(nameof(FailureText))]
     private ObstacleDto _obstacle = obstacle;
-
-    public string TerrainText => TerrainLabels.Get(setting, Obstacle.Terrain);
 
     public string SuccessText => $"+{Obstacle.SuccessGain}";
 

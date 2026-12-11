@@ -1,7 +1,8 @@
 # Univers de science-fiction.
+# Une section [Nom du milieu] crée une case à cocher ; au moins 10 obstacles pour le jouer seul.
 # Format : Obstacle | Test | gain en cas de réussite | effet d'un échec (ecart, malus, fin)
 
-[ruelles]
+[Bas-fonds et coursives urbaines]
 Câbles pendants sous tension | Agilité ou Perception | 1 | malus
 Bennes à déchets empilées | Force ou Escalade | 1 | ecart
 Sol huileux sous les conduites | Agilité ou Endurance | 1 | malus
@@ -23,7 +24,7 @@ Panne de secteur et noir complet | Perception ou Orientation | 1 | ecart
 Escalator à contresens | Athlétisme ou Endurance | 1 | malus
 Volet blindé à abaisser derrière soi | Informatique ou Force | 2 | ecart
 
-[marche]
+[Bazar et zone commerciale]
 Foule devant un écran géant | Agilité ou Charisme | 1 | ecart
 Étal de cuisine renversé et huile bouillante | Agilité ou Esquive | 1 | malus
 Servo-porteur chargé de caisses | Esquive ou Agilité | 1 | ecart
@@ -45,7 +46,7 @@ Générateur à saboter pour couper les lumières | Technologie ou Explosifs | 2
 Prédicateur et ses fidèles | Charisme ou Agilité | 1 | ecart
 Fruits exotiques répandus au sol | Agilité ou Équilibre | 1 | malus
 
-[port]
+[Spatioport et docks]
 Chariot gravitationnel en travers du quai | Pilotage ou Esquive | 1 | ecart
 Poussée des réacteurs d'une navette | Force ou Endurance | 1 | malus
 Conteneurs à escalader | Escalade ou Athlétisme | 1 | ecart
@@ -67,7 +68,7 @@ Navette en phase d'atterrissage | Perception ou Esquive | 1 | ecart
 Passerelle de service au-dessus du vide | Équilibre ou Sang-froid | 1 | fin
 Droïde de piste à reprogrammer | Technologie ou Informatique | 2 | ecart
 
-[haute-ville]
+[Spires et quartiers corporatistes]
 Portique de sécurité biométrique | Informatique ou Bluff | 1 | ecart
 Drones de surveillance | Discrétion ou Technologie | 1 | ecart
 Vigiles privés | Charisme ou Intimidation | 1 | ecart
@@ -89,7 +90,7 @@ Alerte de reconnaissance faciale | Discrétion ou Technologie | 1 | ecart
 Galerie d'art et vitrines fragiles | Agilité ou Discrétion | 1 | malus
 Badge d'un cadre à subtiliser | Dextérité ou Bluff | 2 | ecart
 
-[campagne]
+[Colonie et terres sauvages]
 Champs hydroponiques inondés | Endurance ou Agilité | 1 | malus
 Clôture électrifiée | Technologie ou Athlétisme | 1 | ecart
 Moissonneuse automatisée | Esquive ou Perception | 1 | ecart
@@ -111,7 +112,7 @@ Ravine creusée par l'extraction | Athlétisme ou Agilité | 1 | ecart
 Poste de contrôle de la milice | Bluff ou Charisme | 1 | ecart
 Sol spongieux de terraformation | Endurance ou Survie | 1 | malus
 
-[foret]
+[Jungle extraterrestre]
 Lianes urticantes | Agilité ou Endurance | 1 | malus
 Plante carnivore | Esquive ou Perception | 1 | malus
 Marais acide | Survie ou Agilité | 1 | ecart
@@ -133,7 +134,7 @@ Brume corrosive | Résistance ou Survie | 1 | ecart
 Appeau pour détourner les poursuivants | Ruse ou Connaissance | 2 | ecart
 Fosse digestive sous les feuilles | Perception ou Athlétisme | 1 | fin
 
-[montagne]
+[Désert rocheux et canyons]
 Dunes mouvantes | Endurance ou Survie | 1 | ecart
 Canyon étroit à haute vitesse | Pilotage ou Agilité | 2 | ecart
 Paroi friable | Escalade | 1 | ecart
@@ -155,7 +156,7 @@ Falaise à descendre en rappel | Escalade ou Dextérité | 1 | ecart
 Nuée de charognards volants | Sang-froid ou Esquive | 1 | malus
 Câble de transport minier | Équilibre ou Athlétisme | 2 | fin
 
-[grottes]
+[Mines et tunnels d'astéroïde]
 Boyau de forage où il faut ramper | Agilité ou Endurance | 1 | ecart
 Lampe frontale défaillante | Technologie ou Perception | 1 | malus
 Puits de mine en gravité réduite | Manœuvre en apesanteur ou Agilité | 1 | fin
@@ -177,7 +178,7 @@ Contremaître et son équipe | Bluff ou Intimidation | 1 | ecart
 Faille ouverte sur le vide spatial | Athlétisme ou Sang-froid | 1 | fin
 Robot-chenille de forage à chevaucher | Pilotage ou Équilibre | 2 | malus
 
-[egouts]
+[Conduits et recyclage]
 Cuve de rétention à traverser | Natation ou Endurance | 1 | ecart
 Passerelle corrodée | Perception ou Agilité | 1 | malus
 Ventilateur géant à franchir entre les pales | Agilité ou Perception | 2 | fin
@@ -199,7 +200,7 @@ Vanne à ouvrir sur les poursuivants | Force ou Mécanique | 2 | ecart
 Grille laser de sécurité | Agilité ou Informatique | 1 | malus
 Capsule de transfert des déchets | Technologie ou Sang-froid | 2 | malus
 
-[forteresse]
+[Vaisseau et station spatiale]
 Sas qui se verrouille | Informatique ou Technologie | 1 | ecart
 Gravité artificielle en panne | Manœuvre en apesanteur ou Agilité | 1 | malus
 Patrouille au détour de la coursive | Bluff ou Discrétion | 1 | ecart

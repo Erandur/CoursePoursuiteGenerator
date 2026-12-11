@@ -93,7 +93,7 @@
     <ColumnDefinition Width="92" />
 </Grid.ColumnDefinitions>
                                         <TextBlock Grid.Column="0" Text="{Binding Number}" Style="{StaticResource CellText}" />
-                                        <TextBlock Grid.Column="1" Text="{Binding TerrainText}" Style="{StaticResource CellText}" />
+                                        <TextBlock Grid.Column="1" Text="{Binding Obstacle.Terrain}" Style="{StaticResource CellText}" />
                                         <TextBlock Grid.Column="2" Text="{Binding Obstacle.Title}" Style="{StaticResource CellText}" />
                                         <TextBlock Grid.Column="3" Text="{Binding Obstacle.Test}" Style="{StaticResource CellText}" />
                                         <TextBlock Grid.Column="4" Text="{Binding SuccessText}" Style="{StaticResource CellText}" />

@@ -6,7 +6,9 @@ public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker,
 {
     public const int RoundCount = 10;
 
-    public IReadOnlyList<ObstacleDto> Generate(Setting setting, IReadOnlyCollection<Terrain> terrains)
+    public IReadOnlyList<string> GetTerrains(Setting setting) => catalog.GetTerrains(setting);
+
+    public IReadOnlyList<ObstacleDto> Generate(Setting setting, IReadOnlyCollection<string> terrains)
     {
         var pool = Pool(setting, terrains);
         if (pool.Count < RoundCount)
@@ -18,7 +20,7 @@ public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker,
         return picker.Pick(pool, RoundCount, Recency(setting)).Select(ToDto).ToList();
     }
 
-    public ObstacleDto? PickReplacement(Setting setting, IReadOnlyCollection<Terrain> terrains, IReadOnlyCollection<string> usedTitles)
+    public ObstacleDto? PickReplacement(Setting setting, IReadOnlyCollection<string> terrains, IReadOnlyCollection<string> usedTitles)
     {
         var obstacle = picker.PickReplacement(Pool(setting, terrains), usedTitles, Recency(setting));
         return obstacle is null ? null : ToDto(obstacle);
@@ -52,7 +54,7 @@ public sealed class ChaseService(ObstacleCatalog catalog, ObstaclePicker picker,
 
     private Func<Obstacle, int> Recency(Setting setting) => o => history.Rank(setting, o.Title);
 
-    private List<Obstacle> Pool(Setting setting, IReadOnlyCollection<Terrain> terrains) =>
+    private List<Obstacle> Pool(Setting setting, IReadOnlyCollection<string> terrains) =>
         catalog.Get(setting).Where(o => terrains.Contains(o.Terrain)).ToList();
 
     private static ObstacleDto ToDto(Obstacle o) => new(o.Terrain, o.Title, o.Test, o.SuccessGain, o.FailureEffect);

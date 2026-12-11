@@ -5,19 +5,20 @@ namespace CoursePoursuiteGenerator.Tests;
 
 public class CatalogTests
 {
+    private const string Docks = "Zone portuaire";
+    private const string Sewers = "Égouts";
+
     private static ObstacleCatalog Load() => ObstacleCatalog.Load(Path.Combine(AppContext.BaseDirectory, "Data"));
 
     [Theory]
     [InlineData(Setting.MedievalFantasy)]
     [InlineData(Setting.ScienceFiction)]
-    public void EveryTerrain_HasTwentyDistinctObstacles(Setting setting)
+    public void EveryTerrain_HasEnoughObstaclesForAChaseAndNoDuplicate(Setting setting)
     {
         var obstacles = Load().Get(setting);
 
-        foreach (var terrain in Enum.GetValues<Terrain>())
-        {
-            Assert.Equal(20, obstacles.Where(o => o.Terrain == terrain).Select(o => o.Title).Distinct().Count());
-        }
+        Assert.All(Load().GetTerrains(setting),
+            terrain => Assert.True(obstacles.Count(o => o.Terrain == terrain) >= ChaseService.RoundCount, terrain));
 
         Assert.Equal(obstacles.Count, obstacles.Select(o => o.Title).Distinct().Count());
     }
@@ -27,11 +28,11 @@ public class CatalogTests
     {
         var service = Service(TempFile());
 
-        var table = service.Generate(Setting.MedievalFantasy, [Terrain.Docks, Terrain.Sewers]);
+        var table = service.Generate(Setting.MedievalFantasy, [Docks, Sewers]);
 
         Assert.Equal(10, table.Select(o => o.Title).Distinct().Count());
-        Assert.Equal(5, table.Count(o => o.Terrain == Terrain.Docks));
-        Assert.Equal(5, table.Count(o => o.Terrain == Terrain.Sewers));
+        Assert.Equal(5, table.Count(o => o.Terrain == Docks));
+        Assert.Equal(5, table.Count(o => o.Terrain == Sewers));
     }
 
     private static string TempFile() => Path.Combine(Path.GetTempPath(), $"historique-{Guid.NewGuid():N}.txt");
@@ -45,10 +46,10 @@ public class CatalogTests
         var path = TempFile();
         try
         {
-            var first = Service(path).Generate(Setting.MedievalFantasy, [Terrain.Docks]);
+            var first = Service(path).Generate(Setting.MedievalFantasy, [Docks]);
             Assert.True(Service(path).MarkPlayed(Setting.MedievalFantasy, first));
 
-            var second = Service(path).Generate(Setting.MedievalFantasy, [Terrain.Docks]);
+            var second = Service(path).Generate(Setting.MedievalFantasy, [Docks]);
 
             Assert.Empty(first.Select(o => o.Title).Intersect(second.Select(o => o.Title)));
         }
@@ -65,10 +66,10 @@ public class CatalogTests
         try
         {
             var all = new ObstacleHistory(path);
-            var docks = Load().Get(Setting.MedievalFantasy).Where(o => o.Terrain == Terrain.Docks).ToList();
+            var docks = Load().Get(Setting.MedievalFantasy).Where(o => o.Terrain == Docks).ToList();
             all.Add(Setting.MedievalFantasy, docks.Skip(1).Select(o => o.Title));
 
-            var replacement = Service(path).PickReplacement(Setting.MedievalFantasy, [Terrain.Docks], []);
+            var replacement = Service(path).PickReplacement(Setting.MedievalFantasy, [Docks], []);
 
             Assert.Equal(docks[0].Title, replacement!.Title);
         }
@@ -76,6 +77,14 @@ public class CatalogTests
         {
             File.Delete(path);
         }
+    }
+
+    [Fact]
+    public void Parse_AcceptsAnyTerrainName()
+    {
+        var obstacles = ObstacleCatalog.Parse(["[ Les toits de verre ]", "Obstacle | Test | 1 | ecart"], "test.txt");
+
+        Assert.Equal("Les toits de verre", Assert.Single(obstacles).Terrain);
     }
 
     [Fact]

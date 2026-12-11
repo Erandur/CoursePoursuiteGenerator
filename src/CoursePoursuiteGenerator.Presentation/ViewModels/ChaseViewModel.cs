@@ -51,7 +51,7 @@ public partial class ChaseViewModel(ChaseService chaseService) : ObservableObjec
         Rounds.Clear();
         for (var i = 0; i < setup.Obstacles.Count; i++)
         {
-            Rounds.Add(new RoundEntryViewModel(i + 1, setup.Setting, setup.Obstacles[i]));
+            Rounds.Add(new RoundEntryViewModel(i + 1, setup.Obstacles[i]));
         }
 
         Refresh();
@@ -109,7 +109,7 @@ public partial class ChaseViewModel(ChaseService chaseService) : ObservableObjec
         foreach (var round in Rounds)
         {
             // L'apostrophe évite qu'un tableur interprète +1 ou -1 comme un nombre ou une formule.
-            text.Append($"{round.Number}\t{round.TerrainText}\t{round.Obstacle.Title}\t{round.Obstacle.Test}\t'{round.SuccessText}\t'{round.FailureText}\n");
+            text.Append($"{round.Number}\t{round.Obstacle.Terrain}\t{round.Obstacle.Title}\t{round.Obstacle.Test}\t'{round.SuccessText}\t'{round.FailureText}\n");
         }
 
         try

@@ -23,11 +23,11 @@ Un obstacle compte comme joué dès qu'un résultat est saisi, ou quand le table
 ## Modifier les obstacles
 
 Les tables sont dans `src/CoursePoursuiteGenerator.Application/Data` (`medfan.txt`, `sf.txt`).
-Une ligne par obstacle sous une section de milieu :
+Chaque section `[Nom du milieu]` crée une case à cocher dans l'univers du fichier. Une ligne par obstacle sous la section :
 
     Obstacle | Test | gain | echec (ecart, malus ou fin)
 
-Les tests automatiques attendent 20 obstacles par milieu ; l'application en demande au moins 10 parmi les milieux cochés.
+Pour créer un milieu, ajoute une section. L'application demande au moins 10 obstacles parmi les milieux cochés, et les tests au moins 10 par milieu. Évite deux titres identiques dans un même fichier.
 
 ## Version
 

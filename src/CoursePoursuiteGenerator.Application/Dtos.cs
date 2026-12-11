@@ -2,7 +2,7 @@ using CoursePoursuiteGenerator.Domain;
 
 namespace CoursePoursuiteGenerator.Application;
 
-public sealed record ObstacleDto(Terrain Terrain, string Title, string Test, int SuccessGain, FailureEffect FailureEffect);
+public sealed record ObstacleDto(string Terrain, string Title, string Test, int SuccessGain, FailureEffect FailureEffect);
 
 public sealed record ChaseRulesDto(PlayerRole Role, int StartGap, int TargetGap);
 

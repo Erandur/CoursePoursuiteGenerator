@@ -44,7 +44,7 @@ public partial class SetupViewModel : ObservableObject
 
     public IReadOnlyList<int> GapChoices { get; } = [.. Enumerable.Range(1, 12)];
 
-    public ObservableCollection<CheckableOption<Terrain>> Terrains { get; } = [];
+    public ObservableCollection<CheckableOption<string>> Terrains { get; } = [];
 
     [ObservableProperty]
     private Choice<Setting> _selectedSetting;
@@ -76,16 +76,18 @@ public partial class SetupViewModel : ObservableObject
     private void LoadTerrains()
     {
         var checkedTerrains = Terrains.Where(t => t.IsChecked).Select(t => t.Value).ToHashSet();
-        if (Terrains.Count == 0)
+        var terrains = _chaseService.GetTerrains(SelectedSetting.Value);
+
+        // Chaque univers a ses propres milieux : si aucun n'était coché ici, on coche le premier.
+        if (!terrains.Any(checkedTerrains.Contains) && terrains.Count > 0)
         {
-            checkedTerrains.Add(Terrain.Alleys);
+            checkedTerrains.Add(terrains[0]);
         }
 
         Terrains.Clear();
-        foreach (var terrain in Enum.GetValues<Terrain>())
+        foreach (var terrain in terrains)
         {
-            Terrains.Add(new CheckableOption<Terrain>(
-                terrain, TerrainLabels.Get(SelectedSetting.Value, terrain), checkedTerrains.Contains(terrain)));
+            Terrains.Add(new CheckableOption<string>(terrain, terrain, checkedTerrains.Contains(terrain)));
         }
     }
 
